@@ -1,0 +1,217 @@
+{
+  "id": "4e751fb6-a80d-4511-8f31-2470e8ae6ae5",
+  "initialPrompt": "Create a website inspired by https://ouraring.com/store/rings/oura-ring-4",
+  "siteName": "ouraring.com",
+  "brandBook": {
+    "tones": [
+      "calm",
+      "premium",
+      "insightful",
+      "trustworthy",
+      "elegant"
+    ],
+    "designStyle": {
+      "primaryStyle": [
+        "Elegant"
+      ],
+      "supportingStyles": [
+        "Minimalist",
+        "Luxury",
+        "Modern"
+      ]
+    },
+    "toneOfVoice": "Sophisticated, trustworthy, calm, insightful, premium, personal.",
+    "graphicElements": {
+      "icons": "Clean, minimalist line icons with consistent stroke weight, using the muted charcoal (#4A4741) or secondary blue (#2A72DE) color.",
+      "stickers": "",
+      "illustrations": "Abstract, geometric, or softly rendered illustrations that complement the elegant aesthetic. Avoid busy or overly detailed graphics. Use the brand palette."
+    },
+    "designSummary": "**The Serene Data Sanctuary: A Fusion of Quiet Luxury and Digital Precision**\n\nThe Vision: To create a digital experience that mirrors the Oura Ring's promise of sophisticated, unobtrusive health tracking. We aim for a sanctuary of calm and clarity, where complex health data is presented with elegant simplicity and quiet confidence. The design will evoke a sense of premium quality, trust, and personal well-being, drawing inspiration from luxury fashion and minimalist art.\n\n**Execution Blueprint:**\n1. Embrace Generous Whitespace: Every element will have ample breathing room, creating a sense of calm and focus. This is paramount to the 'elegant' feel.\n2. Typographic Harmony: A classic Serif for headlines will convey gravitas and sophistication, while a clean, modern Sans-Serif will ensure readability and accessibility for detailed health information.\n3. Muted, Sophisticated Palette: A refined color scheme will be built around the inspiration's soft beige and deep charcoal, accented by a subtle metallic tone and the brand's signature blue, used judiciously.\n4. Subtle Interactions: Animations will be minimal, smooth, and purposeful, enhancing the user experience without distraction, reinforcing the premium feel.\n5. Balanced Layouts: Prioritize symmetrical and balanced compositions to foster a sense of order and trust, aligning with the 'elegant' personality.",
+    "layout": {
+      "grid": {
+        "margins": "Generous, typically 80px or more for section breaks.",
+        "padding": "Consistent, often 40px or 60px within containers.",
+        "compositionApproach": "Symmetrical 12-column grid with generous gutters, allowing for balanced layouts and ample whitespace.",
+        "spacing": {
+          "gaps": "Base unit: 8px. All grid gaps are 24px (3x base unit).",
+          "rows": "Flexible, based on content",
+          "columns": "12 columns",
+          "compositionApproach": "Not specified"
+        }
+      },
+      "layoutDna": {
+        "contrastSpectrum": "Subtle, relying on color temperature and typography rather than harsh contrasts.",
+        "densitySpectrum": "Spacious, airy, with significant negative space.",
+        "textVsImageEmphasis": "Balanced, with high-quality imagery supporting the narrative and typography providing clear information.",
+        "complexitySpectrum": "Low to moderate, focusing on clarity and ease of navigation.",
+        "gridAlignmentSpectrum": "Primarily symmetrical and balanced, with occasional asymmetrical elements for visual interest.",
+        "negativeSpaceUsage": "Extensive and intentional, used to define elements and create a sense of calm and luxury."
+      },
+      "heroSectionLayout": "**The Elegant Reveal**\nComposition (Tailwind Spec): Container `h-screen grid place-items-center p-8`. Headline `text-7xl font-bold text-mutedCharcoal` (e.g., 'Unlock Your Potential'). Subtitle `text-xl text-mutedCharcoal opacity-70 mt-4`.\nSignature Hook (Framer Motion Spec): Parent `motion.div` with `initial={{ opacity: 0 }}` and `animate={{ opacity: 1 }}`. Headline `motion.h1` with `transition={{ staggerChildren: 0.05, delayChildren: 0.2 }}`. Each letter `span` within headline has `initial={{ opacity: 0, y: 20 }}` and `animate={{ opacity: 1, y: 0 }}` with `transition={{ duration: 0.5 }}`."
+    },
+    "components": {
+      "images": "Layout Role: Full-bleed background with a fixed position to create a window effect on scroll. | Gallery Type: Horizontal Scroll Filmstrip: A single-row gallery driven by horizontal scroll, where oversized items create a 'peek-a-boo' effect.",
+      "buttons": "Primary: background-color: #2A72DE, color: #FFFFFF, border-radius: 9999px, padding: 12px 24px. Secondary: background-color: transparent, color: #4A4741, border: 1px solid #4A4741, border-radius: 9999px, padding: 12px 24px.",
+      "containers": "Method: Whitespace, Style: 80px vertical margin between sections. Card Style: background-color: #FFFFFF, border-radius: 12px, box-shadow: 0 4px 12px rgba(0,0,0,0.05)."
+    },
+    "palette": {
+      "colors": {
+        "customColors": [
+          {
+            "name": "destructive",
+            "value": "#FF0000"
+          },
+          {
+            "name": "destructiveForeground",
+            "value": "#FFFFFF"
+          },
+          {
+            "name": "accentGold",
+            "value": "#D4AF37"
+          },
+          {
+            "name": "mutedCharcoal",
+            "value": "#4A4741"
+          }
+        ],
+        "background": "#EFE6DB",
+        "secondary": "#2A72DE",
+        "foreground": "#4A4741",
+        "secondaryForeground": "#FFFFFF",
+        "primaryForeground": "#4A4741",
+        "primary": "#EFE6DB"
+      },
+      "paletteUsageGuide": "The primary color (#EFE6DB) serves as the main background and a subtle primary accent, evoking a sense of calm and premium quality. The secondary color (#2A72DE) is used for key calls-to-action and interactive elements, providing a sophisticated contrast. Muted charcoal (#4A4741) is for primary text and secondary UI elements, ensuring readability. A subtle gold (#D4AF37) can be used sparingly for premium accents or highlights, reinforcing the luxury feel. Ensure high contrast for all text elements against their backgrounds.",
+      "paletteAccessibilityNotes": "All color combinations must maintain WCAG AA contrast ratios, especially for text on backgrounds and interactive elements. The primary color (#EFE6DB) and foreground color (#4A4741) provide good contrast for body text. The secondary color (#2A72DE) with white foreground (#FFFFFF) ensures button legibility. Avoid using the gold accent for critical information or text that requires high contrast."
+    },
+    "typography": {
+      "headings": {
+        "font": {
+          "fontFamily": "fraunces",
+          "role": "headings",
+          "fontJustification": ""
+        },
+        "headingsAccessibilityNotes": "Ensure sufficient font size and line height for headings to be easily scanned. Avoid overly decorative or condensed styles for critical headings. Maintain good contrast with the background.",
+        "headingsSimilarFonts": [],
+        "headingsUsageGuide": "Use 'fraunces' for all major headings (H1, H2, H3) to convey sophistication and a premium feel. Headlines should be well-spaced and often centered or aligned symmetrically. Consider using lighter weights for a more delicate, elegant look."
+      },
+      "paragraphs": {
+        "font": {
+          "fontFamily": "roboto",
+          "role": "paragraphs",
+          "fontJustification": ""
+        },
+        "paragraphsUsageGuide": "Use 'roboto' for all body text, captions, and UI labels. This font provides excellent readability and a clean, modern counterpoint to the serif headings. Maintain consistent line height and letter spacing for optimal legibility.",
+        "paragraphsSimilarFonts": [],
+        "paragraphsAccessibilityNotes": "Ensure body text is at least 16px (or equivalent rem) with adequate line height (1.5x font size) for comfortable reading. Maintain strong contrast between text and background."
+      },
+      "customFontFamilies": {},
+      "fontSizes": [
+        {
+          "name": "xs",
+          "size": "0.75rem",
+          "lineHeight": "1.25",
+          "letterSpacing": "0.02em",
+          "fontWeight": "300"
+        },
+        {
+          "name": "sm",
+          "size": "0.875rem",
+          "lineHeight": "1.3",
+          "letterSpacing": "0.03em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "base",
+          "size": "1rem",
+          "lineHeight": "1.5",
+          "letterSpacing": "0.03em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "lg",
+          "size": "1.125rem",
+          "lineHeight": "1.4",
+          "letterSpacing": "0.04em",
+          "fontWeight": "400"
+        },
+        {
+          "name": "xl",
+          "size": "1.25rem",
+          "lineHeight": "1.4",
+          "letterSpacing": "0.04em",
+          "fontWeight": "500"
+        },
+        {
+          "name": "2xl",
+          "size": "1.5rem",
+          "lineHeight": "1.3",
+          "letterSpacing": "0.05em",
+          "fontWeight": "500"
+        },
+        {
+          "name": "3xl",
+          "size": "1.875rem",
+          "lineHeight": "1.2",
+          "letterSpacing": "0.05em",
+          "fontWeight": "600"
+        },
+        {
+          "name": "4xl",
+          "size": "2.25rem",
+          "lineHeight": "1.15",
+          "letterSpacing": "0.06em",
+          "fontWeight": "600"
+        },
+        {
+          "name": "5xl",
+          "size": "3rem",
+          "lineHeight": "1.1",
+          "letterSpacing": "0.06em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "6xl",
+          "size": "3.75rem",
+          "lineHeight": "1.05",
+          "letterSpacing": "0.07em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "7xl",
+          "size": "4.5rem",
+          "lineHeight": "1.05",
+          "letterSpacing": "0.07em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "8xl",
+          "size": "6rem",
+          "lineHeight": "1",
+          "letterSpacing": "0.08em",
+          "fontWeight": "700"
+        },
+        {
+          "name": "9xl",
+          "size": "8rem",
+          "lineHeight": "1",
+          "letterSpacing": "0.08em",
+          "fontWeight": "700"
+        }
+      ],
+      "welcomeSectionTypography": {
+        "placement": "",
+        "implementation": ""
+      }
+    },
+    "originImagesUrls": []
+  },
+  "attachments": {
+    "contentImagesUrls": [],
+    "inspirationImagesUrls": [
+      "https://wixmp-c562ea68f10846b458285ce5.wixmp.com/scraped-screenshots/screenshot-1774648697265.webp"
+    ]
+  },
+  "status": "READY",
+  "plan": "\n\n```json\n{\n  \"sections\": [\n    {\n      \"id\": \"overview\",\n      \"title\": \"## Overview\",\n      \"content\": \"This site showcases the Oura Ring 4 smart ring, providing detailed information about its health tracking features, technical specifications, customization options, and membership benefits.\"\n    },\n    {\n      \"id\": \"key-features\",\n      \"title\": \"## Key features\",\n      \"content\": \"- **View Product Information**: Display comprehensive details about the Oura Ring 4, including materials, sensors, and health tracking capabilities.\\n- **View Tech Specifications**: Show detailed technical specifications including sensors, battery life, compatibility, and supported languages.\\n- **View Customization Options**: Display available finishes and styles for the Oura Ring 4.\\n- **View Membership Details**: Present information about Oura Membership pricing and AI-powered health insights.\\n- **View Health Tracking Features**: Showcase sleep, activity, stress, heart health, and women's health monitoring capabilities.\",\n      \"metadata\": [\n        { \"id\": \"view-product-information\", \"name\": \"View Product Information\" },\n        { \"id\": \"view-tech-specifications\", \"name\": \"View Tech Specifications\" },\n        { \"id\": \"view-customization-options\", \"name\": \"View Customization Options\" },\n        { \"id\": \"view-membership-details\", \"name\": \"View Membership Details\" },\n        { \"id\": \"view-health-tracking-features\", \"name\": \"View Health Tracking Features\" }\n      ]\n    },\n    {\n      \"id\": \"structure\",\n      \"title\": \"## Structure\",\n      \"content\": \"- **Header (Reusable)**: Contains site logo and navigation links to main pages.\\n- **Home Page**: Showcases the Oura Ring 4 with hero section, key features overview, and call-to-action to explore the product.\\n- **Product Details Page**: Displays comprehensive product information including materials, smart sensing technology, and health tracking capabilities.\\n- **Tech Specs Page**: Presents detailed technical specifications, sensors, battery information, and compatibility details.\\n- **Membership Page**: Explains Oura Membership benefits, pricing options, and AI-powered personalized insights.\\n- **Customization Page**: Shows available finishes and color options for personalizing the Oura Ring 4.\\n- **Footer (Reusable)**: Contains links to important pages, contact information, and social media.\"\n    }\n  ],\n  \"apps\": [\n    {\n      \"id\": \"wix-cms\",\n      \"keyFeatures\": [\n        { \"id\": \"view-product-information\", \"name\": \"View Product Information\" },\n        { \"id\": \"view-tech-specifications\", \"name\": \"View Tech Specifications\" },\n        { \"id\": \"view-customization-options\", \"name\": \"View Customization Options\" },\n        { \"id\": \"view-membership-details\", \"name\": \"View Membership Details\" },\n        { \"id\": \"view-health-tracking-features\", \"name\": \"View Health Tracking Features\" }\n      ]\n    }\n  ],\n  \"version\": \"4.0.1\"\n}\n```"
+}
